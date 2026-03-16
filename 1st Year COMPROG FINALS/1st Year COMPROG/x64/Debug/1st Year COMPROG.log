@@ -1,0 +1,4 @@
+﻿  1st Year COMPROG.cpp
+C:\Users\eisse\OneDrive\Desktop\C# WFA\1st Year COMPROG\1st Year COMPROG.cpp(129,36): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\eisse\OneDrive\Desktop\C# WFA\1st Year COMPROG\1st Year COMPROG.cpp(154,36): warning C4244: '-=': conversion from 'float' to 'int', possible loss of data
+  1st Year COMPROG.vcxproj -> C:\Users\eisse\OneDrive\Desktop\C# WFA\1st Year COMPROG\x64\Debug\1st Year COMPROG.exe
